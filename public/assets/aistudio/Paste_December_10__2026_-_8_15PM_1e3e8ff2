@@ -1,0 +1,1812 @@
+# PROJECT: PREMIUM CULINARY MAGAZINE
+## An Original, World-Class Digital Food, Cooking, Culture & Lifestyle Publication
+
+### THE MOST IMPORTANT INSTRUCTION
+
+I want you to build a complete, exceptionally polished, professional-grade culinary magazine website.
+
+Do not just design a homepage.
+Do not create a static visual prototype.
+Do not produce a collection of disconnected pages.
+Do not stop after creating a project plan.
+Do not give me a tutorial about how to build the application.
+
+I want you to actually BUILD THE ENTIRE APPLICATION.
+
+Take as much time and computational effort as you reasonably need to plan, architect, implement, inspect, test, refine, and optimize this project. Do not rush to produce the first acceptable-looking result.
+
+I would rather receive a smaller number of exceptionally well-engineered files than hundreds of poorly organized files.
+
+Make intelligent decisions independently. You have permission to choose the best architecture, technologies, design direction, components, interactions, and implementation details.
+
+If you encounter a decision that has multiple possible solutions, select the most reliable, lightweight, secure, maintainable, and production-appropriate solution.
+
+I want the finished product to feel like a genuine international culinary publication operated by a professional editorial team.
+
+It must be visually exceptional, realistic, content-rich, functional, responsive, secure, lightweight, SEO-friendly, and deployment-ready.
+
+The quality of the actual implementation matters more than the number of features.
+
+---
+
+# 1. THE CREATIVE VISION
+
+Build an original premium culinary publication inspired by the editorial excellence, food journalism, recipe discovery, and visual storytelling of established culinary magazines such as Bon Appétit.
+
+Use these publications as references for understanding professional food editorial design, not as templates to reproduce.
+
+Do not copy:
+
+- Existing magazine branding.
+- Logos.
+- Copyrighted photography.
+- Articles.
+- Recipes verbatim.
+- Distinctive page layouts.
+- Proprietary illustrations.
+- Existing website source code.
+- Brand-specific visual identity.
+
+Create a completely independent publication with its own name, personality, typography, editorial philosophy, visual identity, and content presentation.
+
+The publication should feel like an established, internationally respected food magazine.
+
+Imagine a combination of:
+
+- An award-winning culinary magazine.
+- A professional recipe publication.
+- A food photography exhibition.
+- A chef and restaurant culture journal.
+- A modern cooking education platform.
+- A sophisticated food discovery destination.
+
+The website must make visitors want to explore, read, discover recipes, save dishes, learn techniques, and return.
+
+It should be beautiful without being unnecessarily complicated.
+
+It should be premium without feeling inaccessible.
+
+It should be content-rich without feeling cluttered.
+
+It should be interactive without sacrificing performance.
+
+# 2. BRAND IDENTITY AND CREATIVE DIRECTION
+
+Create a distinctive original magazine brand.
+
+Develop the following:
+
+- Magazine name.
+- Logo and wordmark.
+- Brand personality.
+- Editorial voice.
+- Color palette.
+- Typography system.
+- Photography direction.
+- Icon system.
+- Spacing system.
+- Button styles.
+- Image treatments.
+- Editorial layout rules.
+
+You may choose the final brand name yourself.
+
+Choose something memorable, sophisticated, short, and appropriate for a premium global culinary publication.
+
+Do not use a generic template name.
+
+## Visual direction
+
+I want an editorial aesthetic that feels sophisticated, warm, contemporary, and timeless.
+
+Use a carefully considered combination of:
+
+- Elegant editorial serif typography.
+- Clean modern sans-serif typography.
+- Beautiful food photography.
+- Large editorial headlines.
+- Carefully composed image grids.
+- Generous whitespace.
+- Subtle borders.
+- Beautiful magazine-style layouts.
+- Refined color accents.
+- Minimal navigation.
+- Elegant transitions.
+
+Consider a palette built around warm cream, soft ivory, charcoal, rich earthy tones, and a restrained accent color.
+
+However, establish the final palette based on the brand identity you create.
+
+Avoid excessive gradients, excessive glassmorphism, unnecessary shadows, overused rounded cards, and generic AI-generated website aesthetics.
+
+Do not make everything look like a dashboard.
+
+This is a culinary magazine, not an administration panel.
+
+Use a deliberate mixture of large editorial photography, asymmetric grids, full-width visual stories, elegant typography, and beautifully composed content sections.
+
+The photography should be the visual centerpiece.
+
+# 3. HOMEPAGE — CREATE AN EXCEPTIONAL EDITORIAL EXPERIENCE
+
+The homepage must immediately communicate the quality of the publication.
+
+Do not create a generic hero with a heading, paragraph, and two buttons.
+
+Build a carefully art-directed editorial homepage.
+
+Include the following sections.
+
+## A. Magazine header
+
+Create a professional publication header with:
+
+- Original logo.
+- Main navigation.
+- Search.
+- Recipe discovery.
+- Magazine sections.
+- Subscribe link or subscription information.
+- Mobile navigation.
+- Account access if authentication is configured.
+
+The navigation should be elegant, responsive, and easy to understand.
+
+Use a sticky header only if it genuinely improves navigation.
+
+## B. Main editorial feature
+
+Create a striking lead story.
+
+Use a large, beautiful, realistic food photograph.
+
+Include:
+
+- Editorial category.
+- Compelling headline.
+- Short introduction.
+- Author or editorial attribution where appropriate.
+- Publication date.
+- Reading time.
+- Link to the full story.
+
+The headline should be editorial, interesting, and human.
+
+Avoid generic headings such as "Discover Amazing Recipes".
+
+## C. Today's culinary inspiration
+
+Create an editorial section showcasing selected recipes.
+
+Use carefully designed image compositions.
+
+Each recipe should display:
+
+- Dish photograph.
+- Recipe title.
+- Short description.
+- Cuisine or category.
+- Preparation time.
+- Difficulty.
+- Relevant dietary information where accurate.
+
+## D. Seasonal editorial stories
+
+Create a section featuring seasonal food, ingredients, celebrations, and cooking inspiration.
+
+The section should be data-driven.
+
+Do not hardcode individual stories into the layout.
+
+## E. Popular recipes
+
+Display genuinely useful recipe recommendations.
+
+Include filtering or discovery options.
+
+## F. Food photography feature
+
+Create an image-led editorial section.
+
+This should feel like a professional food photography publication.
+
+Use large imagery, excellent cropping, sophisticated composition, and minimal text.
+
+## G. Chef stories
+
+Feature chefs, culinary personalities, and food professionals.
+
+Use genuine information where verified.
+
+For fictional sample editorial content, clearly use fictional names and do not present fabricated people as real professionals.
+
+## H. Cooking guides
+
+Show educational content covering techniques, ingredients, tools, and cooking fundamentals.
+
+## I. Global cuisine discovery
+
+Introduce visitors to culinary traditions and dishes from different regions.
+
+Include African cuisines prominently, alongside Asian, European, Middle Eastern, Latin American, and other culinary traditions.
+
+Represent cuisines respectfully and avoid stereotypes.
+
+## J. Newsletter subscription
+
+Create a beautifully integrated newsletter section.
+
+Explain what subscribers receive.
+
+Include appropriate validation, success, error, and loading states.
+
+If a newsletter provider has not been connected, implement a clearly documented local/demo state rather than pretending subscriptions have been saved remotely.
+
+## K. Professional footer
+
+Include:
+
+- About the magazine.
+- Editorial team.
+- Contact.
+- Advertise.
+- Newsletter.
+- Privacy policy.
+- Terms.
+- Cookie preferences where applicable.
+- Social links.
+- Copyright information.
+
+All navigation links must work.
+
+# 4. COMPLETE WEBSITE STRUCTURE
+
+Build a genuinely multi-page publication.
+
+At minimum, implement the following routes.
+
+1. Homepage.
+2. Recipes.
+3. Individual recipe detail.
+4. Recipe search results.
+5. Recipe categories.
+6. Breakfast.
+7. Lunch.
+8. Dinner.
+9. Desserts.
+10. Baking.
+11. Drinks.
+12. Vegetarian.
+13. Vegan.
+14. Quick meals.
+15. Global cuisines.
+16. Individual cuisine pages.
+17. Cooking techniques.
+18. Ingredients guide.
+19. Kitchen and equipment guides.
+20. Editorial stories.
+21. Individual editorial article.
+22. Chef profiles.
+23. Individual chef profile.
+24. Food photography stories.
+25. About the publication.
+26. Contact.
+27. Newsletter.
+28. Saved recipes.
+29. Shopping list.
+30. Privacy policy.
+31. Terms and conditions.
+32. Custom 404 page.
+
+Do not create empty routes.
+
+Every route must contain meaningful content and a properly designed experience.
+
+If a route requires unavailable backend functionality, implement the interface and a reliable local/demo experience with a clear explanation of its limitations.
+
+# 5. RECIPE DISCOVERY ENGINE
+
+This is one of the most important parts of the application.
+
+Build a genuinely useful recipe discovery system.
+
+Visitors should be able to discover recipes through:
+
+- Search.
+- Categories.
+- Cuisine.
+- Ingredients.
+- Preparation time.
+- Difficulty.
+- Dietary preferences.
+- Meal type.
+- Cooking method.
+- Popularity.
+- Newest recipes.
+- Seasonal collections.
+
+Implement filters that actually work.
+
+Include sorting options.
+
+Allow multiple filters to be combined.
+
+Provide a clear way to reset filters.
+
+Show a meaningful empty state when no recipes match.
+
+Avoid a search interface that only looks functional.
+
+The search must return actual matching records from the available content source.
+
+Support searching by:
+
+- Recipe name.
+- Ingredient.
+- Cuisine.
+- Category.
+- Relevant keywords.
+
+Use debounced search where appropriate.
+
+Support URL query parameters for shareable search results and filters.
+
+# 6. INDIVIDUAL RECIPE EXPERIENCE
+
+Every recipe must have a beautifully designed, complete recipe page.
+
+This is a critical part of the product.
+
+Create a premium editorial layout containing:
+
+## Recipe introduction
+
+- Recipe title.
+- Large food photograph.
+- Short description.
+- Author or attribution.
+- Cuisine.
+- Category.
+- Preparation time.
+- Cooking time.
+- Total time.
+- Servings.
+- Difficulty.
+- Relevant dietary labels.
+
+## Recipe information
+
+Include:
+
+- Ingredients.
+- Ingredient quantities.
+- Ingredient units.
+- Preparation instructions.
+- Cooking instructions.
+- Temperature information where applicable.
+- Useful cooking notes.
+- Substitutions.
+- Storage guidance where appropriate.
+- Serving suggestions.
+
+## Interactive recipe features
+
+Implement:
+
+1. Adjustable serving sizes.
+2. Automatic ingredient quantity recalculation.
+3. Metric and imperial measurement preferences.
+4. Ingredient checkboxes.
+5. Step-by-step cooking mode.
+6. Previous and next cooking steps.
+7. Cooking timer controls.
+8. Recipe printing.
+9. Recipe sharing.
+10. Save to favorites.
+11. Add ingredients to shopping list.
+12. Related recipe recommendations.
+13. Recipe ratings and reviews when supported by a real data source.
+
+The serving calculator must calculate quantities correctly.
+
+Use structured numeric quantities rather than attempting to manipulate formatted text.
+
+Ensure measurement conversions are reliable.
+
+Do not silently convert ambiguous ingredients incorrectly.
+
+For ingredients with non-linear or context-dependent conversions, provide sensible handling rather than pretending all measurements are interchangeable.
+
+## Cooking mode
+
+Create a focused cooking interface.
+
+It should:
+
+- Display one instruction at a time.
+- Show ingredient reminders.
+- Allow navigation between steps.
+- Support timers.
+- Keep text readable.
+- Prevent accidental loss of progress.
+- Work well on mobile screens.
+
+The visitor should be able to cook from the website without constantly scrolling through a long article.
+
+# 7. REALISTIC FOOD CONTENT AND EDITORIAL QUALITY
+
+The content must feel like a real publication.
+
+Do not fill the website with repetitive generic text.
+
+Create a varied, coherent initial editorial library.
+
+Populate it with realistic original sample content, including:
+
+- A substantial recipe collection.
+- Multiple cuisines.
+- Breakfast dishes.
+- Main meals.
+- Desserts.
+- Baking.
+- Drinks.
+- Vegetarian meals.
+- Vegan meals.
+- Cooking tutorials.
+- Ingredient guides.
+- Editorial articles.
+- Chef profiles.
+- Seasonal stories.
+
+Each item must have meaningful, individually written content.
+
+Do not repeat the same description with different dish names.
+
+Recipes must have coherent ingredient quantities and instructions.
+
+Cooking times must be plausible.
+
+Descriptions must accurately represent the actual dishes.
+
+Do not fabricate nutritional values.
+
+Only provide nutritional information when calculated from reliable ingredient data or supplied by a verified source. Label estimates appropriately.
+
+Clearly distinguish illustrative editorial content from independently verified professional reporting.
+
+Do not invent real restaurant endorsements, awards, chef credentials, interviews, or quotations.
+
+The publication should have a consistent editorial voice.
+
+Write naturally.
+
+Avoid obvious AI-generated filler.
+
+# 8. FOOD PHOTOGRAPHY AND MEDIA DIRECTION
+
+Photography is one of the most important elements of this website.
+
+Use beautiful, realistic, professional food photography.
+
+The photographs should feel like they were produced for an actual culinary magazine.
+
+Prioritize:
+
+- Natural lighting.
+- Beautiful plating.
+- Realistic food textures.
+- Professional composition.
+- Carefully controlled backgrounds.
+- Appropriate color grading.
+- Authentic ingredients.
+- Close-up food photography.
+- Editorial food styling.
+
+Use different photographic treatments for different content.
+
+For example:
+
+- Overhead food photography.
+- Three-quarter plated dish photography.
+- Ingredient close-ups.
+- Restaurant atmosphere.
+- Cooking preparation.
+- Baking processes.
+- Chef portraits.
+- Kitchen environments.
+
+Do not use the same image for every card.
+
+Do not use unrelated images to represent recipes.
+
+Do not display broken image URLs.
+
+Do not depend on unreliable external image links.
+
+Prefer optimized, locally stored image assets with appropriate licenses.
+
+If suitable photographs are unavailable, use properly selected licensed image sources or generated original imagery.
+
+Record the image source, license, and attribution requirements where applicable.
+
+Use responsive image loading.
+
+Use appropriate aspect ratios.
+
+Use lazy loading for below-the-fold images.
+
+Prioritize the main editorial image.
+
+Use descriptive alt text.
+
+Generate appropriate thumbnail sizes.
+
+Use WebP or AVIF when supported.
+
+Avoid loading full-resolution photographs into small cards.
+
+The final experience must not feel like a website filled with generic stock-photo placeholders.
+
+# 9. EDITORIAL ARTICLE SYSTEM
+
+Create a sophisticated editorial reading experience.
+
+Each article should support:
+
+- Headline.
+- Subtitle.
+- Category.
+- Author.
+- Publication date.
+- Updated date where applicable.
+- Estimated reading time.
+- Hero photograph.
+- Article introduction.
+- Body content.
+- Subheadings.
+- Images.
+- Captions.
+- Pull quotes.
+- Related stories.
+- Author biography.
+
+Use a proper reading-width layout.
+
+Make long articles comfortable to read.
+
+Include a reading progress indicator if appropriate.
+
+Support sharing and copying article links.
+
+Use appropriate metadata.
+
+Do not make every article look identical.
+
+Allow different editorial layouts for interviews, guides, essays, food culture stories, and photo essays.
+
+# 10. CHEF AND CONTRIBUTOR PROFILES
+
+Build detailed chef and contributor profile pages.
+
+Include:
+
+- Portrait.
+- Name.
+- Professional description.
+- Culinary interests.
+- Biography.
+- Verified professional background where available.
+- Published stories.
+- Associated recipes.
+- Social links where genuine.
+
+Use realistic fictional sample contributors if real contributor information is unavailable.
+
+Do not fabricate credentials or present fictional profiles as real people.
+
+# 11. SAVED RECIPES AND SHOPPING LIST
+
+Implement useful personal cooking features.
+
+## Saved recipes
+
+Visitors should be able to:
+
+- Save recipes.
+- Remove saved recipes.
+- View saved recipes.
+- Search saved recipes.
+- Organize favorites where appropriate.
+
+For the initial version, support anonymous local storage.
+
+Design the architecture so saved recipes can later synchronize to authenticated accounts.
+
+Do not claim local browser storage is cloud synchronization.
+
+## Shopping list
+
+Implement a complete shopping list.
+
+Visitors should be able to:
+
+- Add recipe ingredients.
+- Add custom ingredients.
+- Edit quantities.
+- Remove ingredients.
+- Check off purchased items.
+- Group ingredients into categories.
+- Clear completed items.
+- Copy or print the list.
+
+When adding ingredients from multiple recipes, avoid blindly combining incompatible units or ingredient variants.
+
+Persist the shopping list locally in the initial version.
+
+Prepare a clean data model for future account synchronization.
+
+# 12. FUTURE AUTHENTICATION AND USER ACCOUNTS
+
+Build the application with future authentication in mind.
+
+Recommended provider:
+
+Supabase Auth.
+
+Prepare a clean integration for:
+
+- Email and password registration.
+- Login.
+- Logout.
+- Password reset.
+- Email verification.
+- User sessions.
+- Account profile.
+- Saved recipes.
+- Personal shopping lists.
+- Newsletter preferences.
+- User settings.
+
+However, do not make the application dependent on Supabase credentials just to start locally.
+
+If credentials are not available:
+
+- Implement the complete authentication-ready architecture.
+- Build the required interface.
+- Create typed service interfaces.
+- Create the provider integration layer.
+- Provide clear environment variable documentation.
+- Implement a transparent guest mode.
+- Keep the application usable.
+
+Do not create fake authentication that merely changes a button to "Logged in".
+
+Do not claim that an account has been created or a password verified when no real authentication provider has handled it.
+
+When credentials are supplied, integrate the real provider.
+
+Use proper session management.
+
+Never expose service-role keys in frontend code.
+
+Use public client credentials only where appropriate.
+
+# 13. BACKEND, DATABASE AND STORAGE ARCHITECTURE
+
+Prepare a production-capable backend architecture.
+
+Recommended backend:
+
+Supabase.
+
+Use it where appropriate for:
+
+- PostgreSQL database.
+- Authentication.
+- Recipe records.
+- Article records.
+- Chef records.
+- User profiles.
+- Saved recipes.
+- Shopping lists.
+- Newsletter subscriptions.
+- Media metadata.
+- Editorial content management.
+
+Use Supabase Storage for images and media when appropriate.
+
+Design the database with proper relationships, indexes, constraints, and validation.
+
+Prepare SQL migrations or schema documentation.
+
+Define Row Level Security policies.
+
+Users must only be able to modify their own private records.
+
+Public editorial content should be readable according to its publication status.
+
+Draft and unpublished editorial content must never be exposed to ordinary public visitors.
+
+Administrative operations must require appropriate authorization.
+
+Do not rely on hidden frontend buttons as security.
+
+Do not expose privileged database credentials.
+
+If no backend credentials exist, implement a complete local-first operating mode with the same application interfaces.
+
+Use a repository/service abstraction so the frontend does not need to be rewritten when a remote database is introduced.
+
+Do not pretend local JSON files or browser storage are a production database.
+
+# 14. EDITORIAL CMS AND ADMINISTRATION
+
+Prepare the application for professional editorial management.
+
+Create an administration architecture that can later support authorized editors and administrators.
+
+Include the design and data model for:
+
+- Recipe creation.
+- Recipe editing.
+- Recipe publication.
+- Recipe drafts.
+- Article creation.
+- Article editing.
+- Article publishing.
+- Category management.
+- Ingredient management.
+- Chef profile management.
+- Media management.
+- Featured homepage content.
+- SEO metadata.
+- Contributor management.
+
+Where possible, implement a functional local development administration interface.
+
+However, do not expose an insecure public admin dashboard.
+
+A real production CMS must enforce authentication and authorization on the server.
+
+Do not hardcode administrator passwords.
+
+Do not add hidden master accounts.
+
+If no authentication provider has been configured, clearly mark administrative operations as development-only and prevent public access to privileged functionality.
+
+Keep the architecture ready for a real authenticated editorial CMS.
+
+# 15. NEWSLETTER AND EMAIL INTEGRATION
+
+Prepare newsletter functionality.
+
+Design a clean provider adapter that can later integrate with a suitable email service.
+
+Possible providers include Resend, Brevo, or another appropriate service.
+
+Implement:
+
+- Email validation.
+- Duplicate subscription handling.
+- Consent.
+- Loading feedback.
+- Success feedback.
+- Error handling.
+- Unsubscribe-ready architecture.
+
+Do not send emails from frontend code using exposed credentials.
+
+If an email provider requires an API key, identify that requirement and document it.
+
+The rest of the website must remain functional without the provider.
+
+# 16. API AND EXTERNAL SERVICE REQUIREMENTS
+
+Before introducing external APIs, carefully evaluate whether they are actually necessary.
+
+Prefer local structured content and self-contained functionality wherever practical.
+
+Do not introduce paid API dependencies unnecessarily.
+
+Potential integrations include:
+
+- Supabase.
+- Resend or Brevo.
+- Analytics, if appropriate.
+- External recipe data providers, only if genuinely useful.
+- Image hosting, if necessary.
+
+If any API is required, explain:
+
+1. Why it is needed.
+2. What functionality depends on it.
+3. Whether it is free or paid.
+4. Whether there is a free alternative.
+5. Whether it requires an account.
+6. Which environment variables are required.
+7. Which credentials must remain private.
+8. Whether the application can work without it.
+
+If a genuinely necessary API key or external account is missing, ask me for it before attempting a real integration that cannot function without it.
+
+However, do not stop building the entire application merely because an optional API key is unavailable.
+
+Implement the provider abstraction, configuration, graceful fallback, and complete local experience.
+
+Never fabricate API responses or claim a remote service is connected when it is not.
+
+# 17. DESIGN SYSTEM AND COMPONENT QUALITY
+
+Create reusable components.
+
+Examples:
+
+- MagazineHeader.
+- MobileNavigation.
+- MagazineFooter.
+- EditorialHero.
+- StoryCard.
+- RecipeCard.
+- RecipeGrid.
+- RecipeFilters.
+- SearchBar.
+- CategoryNavigation.
+- ChefCard.
+- AuthorByline.
+- ArticleLayout.
+- RecipeIngredients.
+- RecipeInstructions.
+- ServingAdjuster.
+- CookingMode.
+- CookingTimer.
+- SaveRecipeButton.
+- ShoppingList.
+- NewsletterForm.
+- ShareMenu.
+- Breadcrumbs.
+- Pagination.
+- EmptyState.
+- ErrorState.
+- LoadingState.
+
+Do not build everything inside one enormous page component.
+
+Do not create unnecessary abstractions for tiny elements.
+
+Use consistent component APIs.
+
+Use TypeScript types.
+
+Separate data, presentation, services, and application logic.
+
+# 18. RECOMMENDED TECHNOLOGY STACK
+
+Choose a modern, stable, maintainable stack.
+
+Recommended:
+
+Frontend and application:
+- Next.js.
+- React.
+- TypeScript.
+- Next.js App Router.
+- Server Components where appropriate.
+- Client Components only where interaction requires them.
+
+Styling:
+- Tailwind CSS.
+- CSS variables.
+- Carefully structured custom CSS.
+- Responsive design.
+
+Icons:
+- Lucide React.
+
+Forms:
+- React Hook Form where appropriate.
+- Zod validation.
+
+Backend:
+- Supabase where configured.
+- Next.js Route Handlers for necessary server endpoints.
+
+Database:
+- PostgreSQL through Supabase.
+
+Storage:
+- Supabase Storage when configured.
+
+State:
+- React state for local interactions.
+- Zustand only where shared state genuinely benefits from it.
+
+Testing:
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Quality:
+- ESLint.
+- Prettier.
+- Strict TypeScript.
+
+Use mutually compatible stable versions.
+
+Avoid experimental features unless they provide a substantial benefit.
+
+Avoid unnecessary dependencies.
+
+Do not introduce Three.js or other heavy technologies into this project unless there is a genuine reason.
+
+This is a culinary editorial publication. Its photography, content, typography, and usability should do the visual work.
+
+# 19. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+This is extremely important.
+
+The website must be exceptionally fast.
+
+A premium publication should not make visitors wait unnecessarily for articles or photographs.
+
+Optimize from the beginning.
+
+## Image performance
+
+- Use responsive image sizes.
+- Use modern image formats.
+- Compress all media.
+- Lazy-load below-the-fold images.
+- Prioritize the main visual.
+- Use correct image dimensions.
+- Prevent layout shifts.
+- Generate thumbnails.
+- Avoid oversized backgrounds.
+- Avoid duplicate image downloads.
+
+## Application performance
+
+- Use Server Components where appropriate.
+- Minimize client-side JavaScript.
+- Avoid unnecessary global state.
+- Split code where beneficial.
+- Avoid unnecessary dependencies.
+- Optimize rendering.
+- Use efficient data fetching.
+- Avoid redundant requests.
+- Cache appropriate public content.
+- Avoid excessive animations.
+- Clean up event listeners.
+- Prevent memory leaks.
+
+## Design performance
+
+Animations must be subtle and purposeful.
+
+Prefer lightweight CSS transitions.
+
+Avoid heavy animation libraries when CSS can achieve the same result.
+
+Avoid scroll hijacking.
+
+Avoid unnecessarily animated backgrounds.
+
+Do not make the website wait for decorative effects before becoming usable.
+
+## Performance targets
+
+Aim for excellent Core Web Vitals.
+
+Target:
+
+- LCP within 2.5 seconds.
+- INP below 200 milliseconds.
+- CLS below 0.1.
+
+These are targets, not claims. Measure the actual production build.
+
+Use Lighthouse and browser profiling.
+
+Fix identified bottlenecks.
+
+The website must remain usable on ordinary laptops, smartphones, and slower connections.
+
+# 20. RESPONSIVE DESIGN
+
+Create an excellent experience across:
+
+- Large desktop monitors.
+- Standard desktop monitors.
+- Laptops.
+- Tablets.
+- Smartphones.
+
+Do not simply scale desktop layouts down.
+
+Design responsive editorial compositions.
+
+Ensure:
+
+- Headlines wrap naturally.
+- Photographs crop appropriately.
+- Navigation works on touch screens.
+- Reading widths remain comfortable.
+- Recipe controls are accessible.
+- Shopping lists work on mobile.
+- Cooking mode works on small screens.
+- Buttons have sufficient touch targets.
+- No horizontal overflow occurs.
+- No overlapping content exists.
+
+Test narrow screens and unusual viewport sizes.
+
+# 21. SECURITY — NON-NEGOTIABLE
+
+Treat security as a first-class engineering requirement.
+
+Do not sacrifice security for convenience.
+
+## Secrets and credentials
+
+NEVER expose:
+
+- Supabase service-role keys.
+- Private API keys.
+- Database passwords.
+- Email provider secrets.
+- Signing secrets.
+- Authentication secrets.
+- Private tokens.
+- Administrative credentials.
+
+Do not put secrets in:
+
+- React components.
+- Client-side JavaScript.
+- Public configuration.
+- GitHub repositories.
+- Committed environment files.
+- Browser local storage.
+- URLs.
+- Public logs.
+
+Use server-only environment variables.
+
+Use NEXT_PUBLIC_ only for values explicitly designed to be public.
+
+Include .env.example with placeholder names and instructions, never real credentials.
+
+Include .gitignore rules that prevent accidental secret commits.
+
+Inspect the code for accidentally exposed credentials.
+
+## Authentication and authorization
+
+- Enforce authorization on the server.
+- Validate all sensitive operations.
+- Use proper session handling.
+- Protect administrative functionality.
+- Enforce database Row Level Security.
+- Never trust the frontend to enforce permissions.
+
+## Input validation
+
+- Validate all user input.
+- Sanitize untrusted content.
+- Prevent XSS.
+- Prevent SQL injection through safe database access.
+- Avoid unsafe HTML rendering.
+- Validate external URLs.
+- Apply rate limiting to sensitive endpoints.
+- Protect newsletter and contact endpoints against spam.
+
+## Security headers
+
+Configure suitable:
+
+- Content Security Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Use a practical CSP that does not break legitimate images, fonts, or application functionality.
+
+## Privacy
+
+Collect only necessary information.
+
+Do not implement unnecessary tracking.
+
+Provide a clear privacy policy.
+
+If analytics are included, respect applicable consent and privacy requirements.
+
+Do not claim legal compliance without reviewing the actual implementation.
+
+## Dependencies
+
+Use maintained packages.
+
+Audit dependencies.
+
+Avoid abandoned packages.
+
+Fix known critical and high-severity vulnerabilities where possible.
+
+# 22. SEO AND EDITORIAL DISCOVERABILITY
+
+SEO is extremely important for a culinary publication.
+
+Implement:
+
+- Unique page titles.
+- Unique meta descriptions.
+- Canonical URLs.
+- Open Graph metadata.
+- Social sharing metadata.
+- XML sitemap.
+- robots.txt.
+- Semantic HTML.
+- Proper heading hierarchy.
+- Breadcrumb navigation.
+- Descriptive image alt text.
+- Internal linking.
+- Search-friendly URLs.
+
+Implement appropriate structured data:
+
+- Recipe schema.
+- Article schema.
+- Person schema where appropriate.
+- Organization or publisher schema.
+- BreadcrumbList schema.
+
+Recipe structured data must reflect the actual recipe.
+
+Never invent ratings, reviews, cooking times, nutritional values, or other structured data simply to improve search appearance.
+
+Ensure important editorial content is available to search engines without requiring client-side interaction.
+
+# 23. ACCESSIBILITY
+
+Follow WCAG 2.2 AA principles where applicable.
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus indicators.
+- Accessible forms.
+- Correct labels.
+- Meaningful alternative text.
+- Sufficient contrast.
+- Screen-reader support.
+- Reduced-motion preferences.
+- Accessible dialogs.
+- Accessible mobile navigation.
+- Proper error announcements.
+
+Do not rely exclusively on color to communicate information.
+
+Do not use images as replacements for essential text.
+
+# 24. LOCAL-FIRST DEVELOPMENT
+
+I want to be able to download the generated project, open it in Visual Studio Code, install dependencies, and start working immediately.
+
+This is mandatory.
+
+Provide a working local development experience.
+
+The project must not require me to configure paid services before I can see and use the core application.
+
+Implement a clear local mode.
+
+When external credentials are unavailable:
+
+- Use the included original sample content.
+- Use local development data.
+- Enable locally persisted favorites.
+- Enable shopping lists.
+- Enable recipe filtering and search.
+- Enable cooking mode.
+- Enable article browsing.
+- Enable the editorial interface.
+- Show appropriate configuration guidance for remote features.
+
+Do not silently pretend that local data is cloud data.
+
+Do not make the application crash because an optional environment variable is missing.
+
+Provide a clear distinction between local development mode and production mode.
+
+# 25. DATA ARCHITECTURE AND NOTHING NEEDLESSLY HARDCODED
+
+This requirement is extremely important.
+
+Do not scatter content throughout React components.
+
+Do not hardcode recipes directly into individual pages.
+
+Do not hardcode article content into layout components.
+
+Do not hardcode social links into multiple places.
+
+Do not duplicate navigation definitions.
+
+Do not hardcode credentials.
+
+Do not hardcode environment-specific URLs.
+
+Do not hardcode secrets.
+
+Create centralized, typed, structured content models.
+
+Separate:
+
+- Brand configuration.
+- Navigation configuration.
+- Recipe data.
+- Article data.
+- Ingredient data.
+- Cuisine data.
+- Category data.
+- Contributor data.
+- Chef data.
+- Social links.
+- SEO defaults.
+- Feature configuration.
+- Environment configuration.
+
+Use stable IDs and slugs.
+
+Make content easy to add, edit, and remove.
+
+Use a repository architecture that can switch between local development data and a real remote backend.
+
+Use environment variables for deployment-specific settings.
+
+The visual components must not depend on where the data comes from.
+
+However, do not overengineer simple values that do not need configuration.
+
+# 26. ERROR HANDLING AND RELIABILITY
+
+The website must handle unexpected conditions gracefully.
+
+Implement:
+
+- Loading states.
+- Empty states.
+- Error states.
+- Missing image fallbacks.
+- Invalid route handling.
+- Invalid form handling.
+- Network failure handling.
+- Backend unavailable states.
+- Authentication unavailable states.
+- Search failure handling.
+- Not-found pages.
+
+Do not show raw stack traces to visitors.
+
+Do not silently hide important errors.
+
+Use development logging and production-safe error reporting.
+
+A missing external API must not destroy the rest of the application.
+
+# 27. CONTENT MANAGEMENT AND FUTURE EXPANSION
+
+Make the project extensible.
+
+It should be possible to introduce the following later without rebuilding the entire application:
+
+- A real editorial team.
+- Multiple authors.
+- User accounts.
+- Paid memberships.
+- Premium recipe collections.
+- Subscription billing.
+- Editorial scheduling.
+- Comments.
+- Recipe reviews.
+- Community contributions.
+- Video cooking tutorials.
+- Audio recipes.
+- Meal planning.
+- Personalized recommendations.
+- Shopping integrations.
+- Advertising integrations.
+- Internationalization.
+- Additional cuisines.
+- A full CMS.
+
+Do not implement unnecessary paid infrastructure now.
+
+Create clean extension points and document future integrations.
+
+# 28. LEGAL AND CONTENT RESPONSIBILITY
+
+Include appropriate starter pages for:
+
+- Privacy.
+- Terms.
+- Cookie preferences if applicable.
+- Copyright.
+- Editorial contact.
+
+Use original editorial content.
+
+Respect image licensing.
+
+Do not copy other publications' recipes or articles.
+
+Include recipe attribution when adapting information from a legitimate source.
+
+Clearly distinguish estimates from verified information.
+
+Do not make unsupported health claims.
+
+For allergy information, provide appropriate ingredient disclosures and avoid claiming that a recipe is allergen-free unless the ingredients and preparation conditions support that claim.
+
+# 29. PROJECT STRUCTURE
+
+Create a professional, understandable project structure.
+
+A recommended structure:
+
+app/
+  layout.tsx
+  page.tsx
+  globals.css
+  not-found.tsx
+  error.tsx
+
+  recipes/
+    page.tsx
+    [slug]/
+      page.tsx
+
+  articles/
+    page.tsx
+    [slug]/
+      page.tsx
+
+  cuisines/
+    page.tsx
+    [slug]/
+      page.tsx
+
+  chefs/
+    page.tsx
+    [slug]/
+      page.tsx
+
+  ingredients/
+    page.tsx
+
+  techniques/
+    page.tsx
+
+  saved/
+    page.tsx
+
+  shopping-list/
+    page.tsx
+
+  about/
+    page.tsx
+
+  contact/
+    page.tsx
+
+  api/
+    newsletter/
+    contact/
+
+components/
+  layout/
+  navigation/
+  editorial/
+  recipes/
+  articles/
+  chefs/
+  forms/
+  shopping/
+  shared/
+
+lib/
+  config/
+  data/
+  repositories/
+  services/
+  validation/
+  security/
+  seo/
+  utils/
+
+types/
+hooks/
+stores/
+public/
+  images/
+  icons/
+  fonts/
+
+supabase/
+  migrations/
+  seed/
+
+tests/
+
+You may improve this structure when necessary.
+
+Do not create a file for every trivial function.
+
+Keep the project maintainable.
+
+# 30. REQUIRED PROJECT FILES
+
+Include all required configuration and documentation files.
+
+At minimum:
+
+- package.json.
+- TypeScript configuration.
+- Next.js configuration.
+- Tailwind configuration where applicable.
+- ESLint configuration.
+- Prettier configuration.
+- .gitignore.
+- .env.example.
+- README.md.
+- LICENSE.
+- Deployment configuration where needed.
+
+Do not omit files necessary to run the project.
+
+Do not use broken imports.
+
+Do not leave empty placeholder components.
+
+Do not leave TODO comments for essential functionality.
+
+# 31. COMPLETE README DOCUMENTATION
+
+Create an exceptionally detailed README.md.
+
+This is a professional GitHub repository.
+
+The README must contain:
+
+1. Project name.
+2. Project overview.
+3. Brand and design concept.
+4. Main features.
+5. Technology stack.
+6. Architecture overview.
+7. Complete folder structure.
+8. Prerequisites.
+9. Installation instructions.
+10. VS Code setup.
+11. Local development instructions.
+12. Environment variable documentation.
+13. Local/demo mode explanation.
+14. Supabase setup.
+15. Database setup.
+16. Database migrations.
+17. Authentication configuration.
+18. Storage configuration.
+19. Newsletter integration.
+20. API configuration.
+21. Testing instructions.
+22. Production build instructions.
+23. Vercel deployment.
+24. Netlify deployment.
+25. Security considerations.
+26. Image and media licensing.
+27. Troubleshooting.
+28. Common errors and solutions.
+29. Contribution guidelines.
+30. Future expansion opportunities.
+31. License information.
+
+Include the exact commands required to install, run, test, and build the application.
+
+The README must reflect the actual implemented project.
+
+Do not document features that do not exist.
+
+Make the instructions simple enough for a beginner using Windows and Visual Studio Code.
+
+# 32. WINDOWS AND VISUAL STUDIO CODE COMPATIBILITY
+
+I use Windows.
+
+Make sure the project works properly in Windows environments.
+
+Do not assume that I am using Ubuntu or macOS.
+
+Use cross-platform scripts wherever possible.
+
+Provide commands compatible with PowerShell.
+
+The expected workflow should be straightforward:
+
+1. Open the project folder in VS Code.
+2. Open the integrated terminal.
+3. Install dependencies.
+4. Configure environment variables if necessary.
+5. Start the development server.
+6. Open the local website.
+
+Avoid unnecessary operating-system-specific dependencies.
+
+Ensure the scripts in package.json work correctly.
+
+Document the required Node.js version.
+
+# 33. VERCEL AND NETLIFY DEPLOYMENT
+
+Prepare the project for deployment to Vercel and Netlify.
+
+Prioritize Vercel compatibility while maintaining a realistic Netlify deployment path.
+
+Implement:
+
+- Production-ready build configuration.
+- Environment variable documentation.
+- Correct image configuration.
+- Appropriate caching.
+- Security headers.
+- Route handling.
+- Production error handling.
+- Database integration configuration.
+- Asset optimization.
+
+Do not make the application dependent on a local development server.
+
+Do not hardcode localhost URLs in production.
+
+Ensure the deployment works without committed secrets.
+
+Explain which environment variables need to be configured in the hosting dashboard.
+
+If a particular integration requires platform-specific configuration, document the differences.
+
+Do not claim deployment has been completed unless the site has actually been deployed.
+
+# 34. TESTING — DO NOT SKIP
+
+Before declaring the project finished, conduct a complete quality review.
+
+Run actual tests wherever the environment allows.
+
+Test:
+
+- Application startup.
+- All major routes.
+- Recipe search.
+- Recipe filters.
+- Recipe sorting.
+- Recipe details.
+- Serving calculator.
+- Ingredient checklist.
+- Cooking mode.
+- Cooking timers.
+- Favorites.
+- Shopping list.
+- Article navigation.
+- Chef profiles.
+- Newsletter validation.
+- Contact form validation.
+- Mobile navigation.
+- Responsive layouts.
+- Missing images.
+- Error states.
+- Local data persistence.
+- Production build.
+
+Also run:
+
+- TypeScript checks.
+- ESLint.
+- Unit tests.
+- Browser tests where available.
+- Dependency audit.
+- Production build.
+
+Inspect the application visually.
+
+Do not assume that successful compilation means the website is finished.
+
+Fix issues rather than hiding them.
+
+Do not disable type checking to make the build pass.
+
+Do not use excessive any types.
+
+Do not claim that tests passed unless they were executed.
+
+If something cannot be tested in your environment, explain exactly what remains to be verified.
+
+# 35. FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+- The complete website exists.
+- The homepage is professionally designed.
+- All essential pages work.
+- Recipe discovery works.
+- Recipe detail pages are complete.
+- Cooking mode works.
+- Shopping lists work.
+- Saved recipes work.
+- Articles are readable.
+- Cuisine discovery works.
+- Chef profiles work.
+- Mobile layouts work.
+- Desktop layouts work.
+- The local development mode works.
+- The application can run without optional API credentials.
+- Future backend integration is architected properly.
+- Authentication integration is prepared.
+- Storage integration is prepared.
+- Secrets are protected.
+- Content is centralized.
+- The website is performant.
+- Accessibility has been considered.
+- SEO is implemented.
+- Error handling exists.
+- Documentation is complete.
+- GitHub readiness is verified.
+- Vercel deployment is prepared.
+- Netlify deployment is documented.
+- Production build succeeds.
+
+The finished website must be a real application, not a visual demonstration.
+
+---
+
+# 36. YOUR FINAL EXECUTION INSTRUCTIONS
+
+Now I want you to actually implement this entire project.
+
+This is a SINGLE-PROMPT, COMPLETE-BUILD REQUEST.
+
+Do not divide the work into phases requiring my approval.
+
+You may internally organize your work into stages, but you must continue through all of them until the complete implementation has been produced.
+
+Take as much time as reasonably possible.
+
+Think deeply before choosing the architecture.
+
+Inspect your own implementation carefully.
+
+Make intelligent decisions.
+
+Prioritize the quality of the finished application over the speed of generating code.
+
+Do not stop after writing the homepage.
+
+Do not stop after creating the project structure.
+
+Do not stop after implementing the visual design.
+
+Do not stop after creating mock components.
+
+Complete the entire requested application.
+
+If Google AI Studio has access to a file-writing or project workspace, use it to create the actual files directly.
+
+If the environment supports running commands, install dependencies, run the application, inspect the output, run tests, and fix problems.
+
+If some functionality cannot be fully activated because credentials or external services are unavailable, implement the complete integration-ready architecture and a working local alternative.
+
+Do not invent credentials or fake external connections.
+
+If you genuinely require an API key or account that cannot be replaced by a local implementation, identify the exact requirement and ask me for it. Do not block unrelated development.
+
+## CODE QUALITY REQUIREMENTS
+
+Write clean, pure, professional code.
+
+By pure code, I mean:
+
+- No unnecessary complexity.
+- No unnecessary dependencies.
+- No duplicated logic.
+- No giant components.
+- No messy inline code.
+- No unexplained magic values.
+- No careless type assertions.
+- No insecure shortcuts.
+- No broken imports.
+- No unused code.
+- No dead controls.
+- No fake functionality.
+- No unnecessary files.
+- No scattered hardcoded content.
+- No exposed secrets.
+- No avoidable performance problems.
+
+Use meaningful names.
+
+Use strong TypeScript types.
+
+Keep components focused.
+
+Keep application logic separate from presentation.
+
+Handle errors deliberately.
+
+Make code readable and maintainable.
+
+I want to be able to open the project in VS Code and understand where things belong.
+
+## THE FINAL QUALITY EXPECTATION
+
+I want this culinary magazine to look and behave like a real, premium, internationally competitive digital publication.
+
+The food photography must be beautiful.
+
+The articles must feel editorial.
+
+The recipes must be useful.
+
+The navigation must be effortless.
+
+The design must be sophisticated.
+
+The code must be clean.
+
+The architecture must be secure.
+
+The application must be lightweight.
+
+The mobile experience must be excellent.
+
+The content must feel authentic.
+
+The website must be ready for GitHub.
+
+The local development experience must be straightforward.
+
+The deployment experience must be straightforward.
+
+The future backend integration must be straightforward.
+
+Do not sacrifice real functionality for screenshots.
+
+Do not sacrifice performance for unnecessary effects.
+
+Do not sacrifice security for convenience.
+
+Do not sacrifice usability for visual creativity.
+
+Do not sacrifice maintainability for speed.
+
+**BUILD THE COMPLETE PRODUCT NOW.**
+
+At the end, provide:
+
+1. A summary of the completed application.
+2. The complete project file structure.
+3. All created and modified files.
+4. The exact installation commands.
+5. The exact VS Code startup instructions.
+6. Required environment variables.
+7. API requirements, if any.
+8. Backend and authentication configuration status.
+9. Testing results.
+10. Production build results.
+11. GitHub publishing instructions.
+12. Vercel deployment instructions.
+13. Netlify deployment instructions.
+14. Any remaining limitations that genuinely require my action.
+
+Be honest about what was actually implemented, tested, and verified.
+
+The ultimate goal is to deliver a complete, beautiful, secure, lightweight, original, and professionally engineered culinary magazine that exceeds the expectations of a conventional portfolio or website project.

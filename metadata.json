@@ -1,0 +1,6 @@
+{
+  "name": "Saffron & Ash — Culinary Journal",
+  "description": "An independent digital culinary publication celebrating East African food culture, global recipes, chef profiles, and seasonal cooking craft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
